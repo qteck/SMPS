@@ -1,53 +1,68 @@
-**Three Phase Converter**
-
-This repository presents the design and configuration of the driving algorithm for a three phase converter with minimal settings.
+**# Three-Phase Converter**
 
 
 
-**Three modulation signals**
+**This repository presents the design and configuration of the driving algorithm for a three-phase converter with minimal settings.**
 
 
 
-**One carrier signal**
-
-Trise = Tfall = Tcarrier/2
+**## Design Configuration**
 
 
 
-**Transistor switching**
+**1. \*\*Modulation signals\*\***
 
-Upper Transistor conditional: V=IF(V(mod1)>V(carrier), 10, -5)
+&#x20;  **- Three modulation signals.**
 
-Lower Transistor Conditional: V=IF(V(mod2)<V(carrier), 10, -5)
+&#x20;  **- One carrier signal.**
 
-
-
-**Coils**
-
-L1 = L2 = L3
-
-Rseries = 1m as suggested by LTSpice - for numerical stability, convergence
-
-Rparallel = 100k (value that makes the curve look good and the simulation swift). Reason: Discharge/dissipate the current stored in the coils.
+&#x20;  **- Trise = Tfall = Tcarrier/2.**
 
 
 
-**Resistence at the star point**
+**2. \*\*Transistor switching\*\***
 
-R1 = R2 = R3 are used for modelling to allow measurements at the star point. Their values influence the current discharge of the coils.
+&#x20;  **- Upper transistor conditional: `V=IF(V(mod1)>V(carrier), 10, -5)`**
 
-
-
-**Ideal Switches**
-
-.model IDEALSW SW(Ron=10m, Roff=10Meg) - Ron can be any value that makes the simulation swift. Roff is the off resistence. The definition needs to be included in the simulation file.
+&#x20;  **- Lower transistor conditional: `V=IF(V(mod2)<V(carrier), 10, -5)`**
 
 
 
-**The simulation output**
-The simulation shows three curves shifted by 120 degrees from one another. When compared with the circuit using MOSFETs as switches, it shows that the harmonics coupled onto the fundamental waves are not present.
+**3. \*\*Coils\*\***
+
+&#x20;  **- L1 = L2 = L3.**
+
+&#x20;  **- Rseries = 1m as suggested by LTspice for numerical stability and convergence.**
+
+&#x20;  **- Rparallel = 100k (value that makes the curve look good and the simulation swift).**
+
+&#x20;  **- Reason: Discharge and dissipate the current stored in the coils.**
 
 
 
+**4. \*\*Resistance at the star point\*\***
 
+&#x20;  **- R1 = R2 = R3 are used for modelling to allow measurements at the star point.**
+
+&#x20;  **- Their values influence the current discharge of the coils.**
+
+
+
+**5. \*\*Ideal switches\*\***
+
+&#x20;  **- `.model IDEALSW SW(Ron=10m, Roff=10Meg)`**
+
+&#x20;  **- Ron can be any value that makes the simulation swift.**
+
+&#x20;  **- Roff is the off resistance.**
+
+&#x20;  **- The definition needs to be included in the simulation file.**
+
+
+
+**## Simulation Output**
+
+
+
+**The simulation shows three curves shifted by 120 degrees from one another. When compared with the circuit using MOSFETs as switches, it shows that the harmonics coupled onto the fundamental waves are not present.**
 
