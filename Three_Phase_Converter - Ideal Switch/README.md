@@ -17,11 +17,11 @@ This repository presents the design and configuration of the driving algorithm f
    - L1 = L2 = L3.
    - Rseries = 1m as suggested by LTspice for numerical stability and convergence.
    - Rparallel = 100k (value that makes the curve look good and the simulation swift).
-   - Reason: Discharge and dissipate the current stored in the coils.
+   -- Reason: Discharge and dissipate the current stored in the coils.
 
 4. **Resistance at the star point**
    - R1 = R2 = R3 are used for modelling to allow measurements at the star point.
-   - Their values influence the current discharge of the coils.
+   -- Their values influence the current discharge of the coils.
 
 5. **Ideal switches**
    - `.model IDEALSW SW(Ron=10m, Roff=10Meg)`
