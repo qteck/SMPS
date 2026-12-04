@@ -31,4 +31,4 @@ This repository presents the design and configuration of the driving algorithm f
 
 ## Simulation Output
 
-The simulation shows three curves shifted by 120 degrees from one another. When compared with the circuit using MOSFETs as switches, it shows that the harmonics coupled onto the fundamental waves are not present.
+The simulation shows three curves shifted by 120 degrees from one another. When compared with the circuit using MOSFETs as switches, it shows that the 3rd harmonics coupled onto the fundamental waves is not present.
