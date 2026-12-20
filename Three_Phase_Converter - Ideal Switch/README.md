@@ -51,33 +51,23 @@ Each phase can switch between 0 V and 40 V.
 
 ## 3. Mathematical Relationships
 
-The floating neutral voltage is calculated as:
+NEUTRAL VOLTAGE:
 
-\[
-V_N = \frac{V_A+V_B+V_C}{3}
-\]
-
-Individual phase output voltages:
-
-\[
-V_{AN}=V_A-V_N
-\]
-
-\[
-V_{BN}=V_B-V_N
-\]
-
-\[
-V_{CN}=V_C-V_N
-\]
+VN = (VA + VB + VC) / 3
 
 
-The sum of the three phase-to-neutral voltages is always zero:
+PHASE-TO-NEUTRAL VOLTAGES:
 
-\[
-V_{AN}+V_{BN}+V_{CN}=0
-\]
+VAN = VA - VN
 
+VBN = VB - VN
+
+VCN = VC - VN
+
+
+SUM OF PHASE VOLTAGES:
+
+VAN + VBN + VCN = 0
 
 
 ## Simulation Output
